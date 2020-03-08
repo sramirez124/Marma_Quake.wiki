@@ -1,5 +1,2 @@
-## What is the project? If you can come up with a name for the level, mention it here.
-Project Quake is 
-What are the level's goals? What is the level trying to do? Is it intended for teams or free for all?
-What is the setting and theme of the level? Any good reasons you chose these? Do the reinforce or dovetail with the goal of the level? (if not, no big deal)
-Make this more about the level itself as opposed to about how your teacher is making you do this to help you get a job or get better at level design. In other words, don't talk about you, talk about the level. 
+## What is the project? 
+Project Quake is a map focused on delivering a fast-paced multiplayer experience for quake. The map will be made so that 2-4 players will battle it out in an FFA (Free-for-All) game mode. As players battle it out to 25 kills they will experience a non-stop action-packed map to keep everyone on their feet. The map will be set inside a foundry deep inside a volcanic mountain. I chose this theme because it felt like it would be a great setting for a non-stop action map that this will become. 
