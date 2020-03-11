@@ -1,6 +1,6 @@
 Welcome to the quakemultiplayerlevel wiki!
 
-# Project Quake
+# Magma Chamber
 Project Quake is a multiplayer map for 2 - 4 players made using Trenchbroom. Below are links and descriptions of the project's file.
 
 ## Manifesto
