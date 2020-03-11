@@ -1,7 +1,7 @@
 Welcome to the quakemultiplayerlevel wiki!
 
 # Marma Chamber
-Magma Chamber is a multiplayer map for 2 - 4 players made using Trenchbroom. Below are links and descriptions of the project's file.
+Marma Chamber is a multiplayer map for 2 - 4 players made using Trenchbroom. Below are links and descriptions of the project's file.
 
 ## Manifesto
 A [manifesto](https://github.com/sramirez124/quakemultiplayerlevel/wiki/Manifesto) with a deeper description of the map and why I am creating it.
