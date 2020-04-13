@@ -1,4 +1,4 @@
-![](https://puu.sh/FjIP0/5a477dc52a.png)
+![](https://puu.sh/FqzKW/cbe580c5a6.png)
 
 ## Star Symbols 
 - Its hard to see due to MS paint, but the stars located in the corners are the health pickups.
