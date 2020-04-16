@@ -17,4 +17,9 @@ After some time away due to current events, I have finally designed a new layout
 # Entry 6 - 4/5/2020 Lighting and Textures
 The new map is fully grey boxed and ready for texture. Along with texturing I will also be adding lights and testing that out. My goal with lighting is to have the lava be the main light source on the map. There are some hallways and I tried incorporating lava into them but the parts without lava will use lights built into the texture and torches.
 
-# Entry 7 4/10/2020 First Playtest
+# Entry 7 4/10/2020 Lighting and Textures Complete
+![](https://puu.sh/FypTF/ae28721f26.jpg)
+The new map has textures and has lights! Texturing was both fun and annoying to work with. While I learned some valuable tips after I was done texturing I went back and fixed any known issues I could see. Lighting was easy and was really just putting a light down and testing the map to see how it looks. 
+
+# Entry 8 4/11/2020 Playtest
+With the map done, I conducted a playtest today to see what other people think of the map.
