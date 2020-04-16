@@ -22,4 +22,14 @@ The new map is fully grey boxed and ready for texture. Along with texturing I wi
 The new map has textures and has lights! Texturing was both fun and annoying to work with. While I learned some valuable tips after I was done texturing I went back and fixed any known issues I could see. Lighting was easy and was really just putting a light down and testing the map to see how it looks. 
 
 # Entry 8 4/11/2020 Playtest
-With the map done, I conducted a playtest today to see what other people think of the map. I have gotten very good date for my map. One detail I got was that I should add more detail to the map and adjust the lights in certain areas. One problem I see with an open map like mine is lighting. So a key point I'm taking from this is I need to make sure the lights are working and look good wherever the lava is the main source
+With the map done, I conducted a playtest today to see what other people think of the map. I have gotten a very good date for my map. One detail I got was that I should add more detail to the map and adjust the lights in certain areas. One problem I see with an open map like mine is lighting. So a key point I'm taking from this is I need to make sure the lights are working and look good wherever the lava is the main source
+
+# Entry 9 4/12/2020 Example of Added Map Detail
+Below is an example of how you can add detail to your map. Below is an entrance to the church in my map
+![](https://puu.sh/Fyqdy/8044470936.png)
+
+As you can see, the building is pretty bland and is all one color, below I show how I added detail to it.
+
+![](https://puu.sh/FyqNx/6914638baa.png)
+
+Now you can see that I add more detail to it. I don't believe I am done yet but I like how it looks at the moment. While it may not look good, for me starting with details like this gets your creative side going. This may or may not change but the main goal was to take an existing structure and give it more flair. 
