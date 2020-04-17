@@ -38,4 +38,8 @@ Now you can see that I add more detail to it. I don't believe I am done yet but 
 
 # Entry 10 4/15/2020 Playtest 2 Feedback and Level Production
 
-After a second playthrough, it seems all the issues with the first playthrough have been solved and people are having more fun with the map. It seems the imbalance of power weapon placements really set the map back and fixing them, along with the platform issues on the lava have made the map more balanced and fun to play. I also added a new lift to the map shown below. ![](https://puu.sh/FyCeb/257331edc3.png) This lift was heavily inspire by dumptruck_ds design from one of his videos.
+After a second playthrough, it seems all the issues with the first playthrough have been solved and people are having more fun with the map. It seems the imbalance of power weapon placements really set the map back and fixing them, along with the platform issues on the lava have made the map more balanced and fun to play. I also added a new lift to the map shown below. ![](https://puu.sh/FyCeb/257331edc3.png) This lift was heavily inspired by dumptruck_ds design from one of his videos.
+
+# Entry 11 4/16/2020 Marma V1.0 Release
+
+After the second playtest and final adjustments, Marma has entered to release v1.0! The link with the zip file and a youtube walkthrough can be found [here.](https://github.com/sramirez124/Marma_Quake/releases/tag/v1.0) The zip file includes the map and the .map file with a readme so you can edit the map and make your own changes, fix, or tweak. 
