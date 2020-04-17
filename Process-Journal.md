@@ -21,8 +21,8 @@ The new map is fully grey boxed and ready for texture. Along with texturing I wi
 ![](https://puu.sh/FypTF/ae28721f26.jpg)
 The new map has textures and has lights! Texturing was both fun and annoying to work with. While I learned some valuable tips after I was done texturing I went back and fixed any known issues I could see. Lighting was easy and was really just putting a light down and testing the map to see how it looks. 
 
-# Entry 8 4/11/2020 Playtesting Feedback
-With the map done, I conducted a playtest today to see what other people think of the map. I have gotten a very good date for my map. One detail I got was that I should add more detail to the map and adjust the lights in certain areas. One problem I see with an open map like mine is lighting. So a key point I'm taking from this is I need to make sure the lights are working and look good wherever the lava is the main source
+# Entry 8 4/11/2020 Playtest 1 Feedback
+With the map done, I conducted a playtest today to see what other people think of the map. I have gotten a very good date for my map. One detail I got was that I should add more detail to the map and adjust the lights in certain areas. One problem I see with an open map like mine is lighting. So a key point I'm taking from this is I need to make sure the lights are working and look good wherever the lava is the main source. Secondly, a major complaint seen in the testing was the spawn point of rockets, armor, and health. The main issue was that both the highest armor, health, and rockets were located in one hallway. Which leads to one player dominating the map. This also lead to the players only going to one portion of the map and ignoring the rest. Yet one player dominating the map was the only reason players didn't go to the other parts of the map. Players noted that the platform portion of the map was unfair and it was impossible to complete. Also the lack of good power weapons, health and armor offered no incentive to go to that location.
 
 # Entry 9 4/14/2020 Level Production
 Below is an example of how you can add detail to your map. Below is an entrance to the church in my map
