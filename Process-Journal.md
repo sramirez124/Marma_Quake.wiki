@@ -24,6 +24,8 @@ The new map has textures and has lights! Texturing was both fun and annoying to 
 # Entry 8 4/11/2020 Playtest 1 Feedback
 With the map done, I conducted a playtest today to see what other people think of the map. I have gotten a very good date for my map. One detail I got was that I should add more detail to the map and adjust the lights in certain areas. One problem I see with an open map like mine is lighting. So a key point I'm taking from this is I need to make sure the lights are working and look good wherever the lava is the main source. Secondly, a major complaint seen in the testing was the spawn point of rockets, armor, and health. The main issue was that both the highest armor, health, and rockets were located in one hallway. Which leads to one player dominating the map. This also lead to the players only going to one portion of the map and ignoring the rest. Yet one player dominating the map was the only reason players didn't go to the other parts of the map. Players noted that the platform portion of the map was unfair and it was impossible to complete. Also the lack of good power weapons, health and armor offered no incentive to go to that location.
 
+You can see all the responses at this [link.](https://forms.office.com/Pages/DesignPage.aspx#Analysis=true&FormId=iPI-JJl3_E6v9f3k4_HJjc-JYtwIos5Fg8H4QPJyDX1UQldDTDJRWllJTFcxNVZSWUFINzVCMkFPUi4u&TopView=SurveyResults)
+
 # Entry 9 4/14/2020 Level Production
 Below is an example of how you can add detail to your map. Below is an entrance to the church in my map
 ![](https://puu.sh/Fyqdy/8044470936.png)
