@@ -35,3 +35,7 @@ As you can see, the building is pretty bland and is all one color, below I show 
 ![](https://puu.sh/FyqNx/6914638baa.png)
 
 Now you can see that I add more detail to it. I don't believe I am done yet but I like how it looks at the moment. While it may not look good, for me starting with details like this gets your creative side going. This may or may not change but the main goal was to take an existing structure and give it more flair. 
+
+# Entry 10 4/15/2020 Playtest 2 Feedback and Level Production
+
+After a second playthrough, it seems all the issues with the first playthrough have been solved and people are having more fun with the map. It seems the imbalance of power weapon placements really set the map back and fixing them, along with the platform issues on the lava have made the map more balanced and fun to play. I also added a new lift to the map shown below. ![](https://puu.sh/FyCeb/257331edc3.png) This lift was heavily inspire by dumptruck_ds design from one of his videos.
